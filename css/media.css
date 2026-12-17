@@ -77,6 +77,11 @@
         max-height: 228px;
     }
 
+    .image__choice img {
+        width: 70px;
+        height: 70px;
+    }
+
     .download__btn {
         font-size: 16px;
         padding: 7px 0;
