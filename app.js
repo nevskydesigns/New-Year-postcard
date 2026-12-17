@@ -242,6 +242,17 @@ const musicBtnImg = musicPlay.querySelector('img')
 
 let songsList = [
     {   
+        src: 'music/Ava_Max-1_Wish.mp3',
+        title: '1 Wish - Ava Max',
+        thumbnail: 'img/ava-max.jpg'
+    },
+
+    {   
+        src: 'music/Kadiatou-Christmas_night_with_you.mp3',
+        title: 'Christmas night with you - Kadiatou',
+        thumbnail: 'img/kadiatou.jpg'
+    },
+    {   
         src: 'music/Michael_Buble-Winter_Wonderland.mp3',
         title: 'Winter Wonderland - Michael Buble',
         thumbnail: 'img/michael_buble.jpg'
