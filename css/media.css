@@ -101,6 +101,10 @@
         font-size: 8px;
     }
 
+    .music-playlist__controls{
+        gap: 30px;
+    }
+
     .music-playlist__btn {
         width: 20px;
         height: 20px;
@@ -116,7 +120,7 @@
 
     .music__progress {
         height: 2px;
-        width: auto;
+        /* width: auto; */
     }
 
     .music__progress::-webkit-slider-thumb {
