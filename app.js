@@ -347,12 +347,12 @@ let musicProgress = document.querySelector('.music__progress')
 function playPause() {
     if(musicBtnImg.src === 'http://127.0.0.1:5500/img/pause.svg') {
         musicPlayer.pause()
-        musicBtnImg.src = '../img/play.svg'
+        musicBtnImg.src = 'img/play.svg'
     }
 
     else {
         musicPlayer.play()
-        musicBtnImg.src = '../img/pause.svg'
+        musicBtnImg.src = 'img/pause.svg'
         setInterval(() => {
             musicProgress.value = musicPlayer.currentTime
         }, 500)
@@ -370,7 +370,7 @@ musicPlayer.onloadedmetadata = () => {
 musicProgress.onchange = function() {
     musicPlayer.play()
     musicPlayer.currentTime = musicProgress.value
-    musicBtnImg.src = '../img/pause.svg'
+    musicBtnImg.src = 'img/pause.svg'
 }
 
 let number = 0
@@ -393,7 +393,7 @@ musicNext.addEventListener('click', () => {
 
     musicPlayer.load()
     musicPlayer.play()
-    musicBtnImg.src = '../img/pause.svg'
+    musicBtnImg.src = 'img/pause.svg'
 })
 
 musicBack.addEventListener('click', () => {
@@ -414,7 +414,7 @@ musicBack.addEventListener('click', () => {
     musicDescr.textContent = musicDict[currentSong]
     musicPlayer.load()
     musicPlayer.play()
-    musicBtnImg.src = '../img/pause.svg'
+    musicBtnImg.src = 'img/pause.svg'
 })
 
 musicPlayer.addEventListener('ended', () => {
@@ -444,7 +444,7 @@ const musicList = document.querySelector('.music__list')
 musicListBtn.addEventListener('click', () => {
     if (musicListBtn.classList.contains('no--active')) {
         musicListBtn.classList.remove('no--active')
-        musicList.style.visibility = 'visible'
+        musicList.style.display = 'block'
         musicList.style.opacity = '100%'
         musicList.classList.remove('music-list-hidden')
         musicList.classList.add('music-list-displayed')
@@ -453,7 +453,7 @@ musicListBtn.addEventListener('click', () => {
 
     else{
         musicListBtn.classList.add('no--active')
-        musicList.style.visibility = 'hidden'
+        musicList.style.display = 'none'
         musicList.style.opacity = '0%'
         musicList.classList.add('music-list-hidden')
         musicList.classList.remove('music-list-displayed')
@@ -489,7 +489,7 @@ musicItem.forEach((change) => {
             musicDescr.textContent = musicDict[change.dataset.song]
             musicPlayer.load()
             musicPlayer.play()
-            musicBtnImg.src = '../img/pause.svg'
+            musicBtnImg.src = 'img/pause.svg'
         }
         else {
             alert('Произошла ошибка')
