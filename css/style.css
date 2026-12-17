@@ -1,0 +1,626 @@
+html,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Marmelad';
+    src: url(/fonts/Marmelad/Marmelad-Regular.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Tenor Sans';
+    src: url(/fonts/Tenor_Sans/TenorSans-Regular.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url(/fonts/Open_Sans/OpenSans-Regular.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url(/fonts/Open_Sans/OpenSans-Medium.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url(/fonts/Open_Sans/OpenSans-Bold.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url(/fonts/Cormorant_Garamond/CormorantGaramond-Regular.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url(/fonts/Cormorant_Garamond/CormorantGaramond-Medium.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url(/fonts/Cormorant_Garamond/CormorantGaramond-Bold.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Brusnika';
+    src: url(/fonts/Brusnika/Brusnika-normal.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Soroka';
+    src: url(/fonts/Soroka/SOROKA.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Intro Script R';
+    src: url(/fonts/Intro_Script/introscriptr.woff2) format(woff2);
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    /* background-color: #d8c8b8; */
+    background-color: #80868a;
+    color: var(--strawberry-cream);
+    font-family: 'Tenor Sans', sans-serif;
+    font-weight: 400;
+    background-image: url(/img/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y: -200px;
+    /* background-image: url(/img/snow-gif.gif);
+    background-size: 30%; */
+}
+
+:root {
+    --mulled-wine: #78211e;
+    --holly-leaf: #616852;
+    --cinnamon-sugar: #bb9771;
+    --frosty-silver: #beb3ac;
+    --hunter-green: #386641;
+    --terracota: #bc4749;
+    --cotton-field: #f2e8cf;
+    --dusty-rose: #ea969a;
+    --bone: #e7dfde;
+    --berry: #77121e;
+    --blush: #e1827e;
+    --strawberry-cream: #f4c5c5;
+    --white: #fff;
+    /* #e5d9c7 */
+}
+
+.container {
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero {
+    padding-top: 40px;
+    padding-bottom: 170px;
+    position: relative;
+}
+
+.hero__title {
+    margin: 0;
+    margin-bottom: 25px;
+    color: var(--white);
+    font-size: 28px;
+    text-align: center;
+}
+
+.postcard {
+    width: 600px;
+    height: 400px;
+    /* background-color: #fff; */
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #78211e 32px, #78211e 64px);
+	background-color: #E4E4ED;
+    padding: 20px;
+}
+
+.postcard__body {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: var(--cinnamon-sugar);
+    padding: 20px;
+}
+
+.postcard__sticker {
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 120px;
+    height: 120px;
+    background-image: url(/img/candy_cane.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.postcard__textarea {
+    box-sizing: border-box;
+    resize: none;
+    width: inherit;
+    height: inherit;
+    outline: none;
+    border: none;
+    /* background-color: rgba(166, 237, 166, 0.4); */
+    background-color: transparent;
+    color: var(--white);
+    font-size: 14px;
+}
+
+.postcard__textarea::placeholder {
+    color: #484848;
+}
+
+.postcard__textarea:focus {
+    outline: none;
+    border: none;
+}
+
+.envelope__body {
+    width: 700px;
+    height: 440px;
+    background-color: var(--hunter-green);
+    position: absolute;
+    z-index: -1;
+    top: 450px;
+}
+
+.envelope__body::before {
+    display: block;
+    content: "";
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 220px 0 220px 350px;
+    border-color: transparent transparent transparent var(--hunter-green);
+    transform: rotate(0deg);
+}
+
+.envelope__body::after {
+    display: block;
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 220px 350px 220px 0;
+    border-color: transparent var(--hunter-green) transparent transparent;
+    transform: rotate(0deg);
+}
+
+@keyframes envelope-move-down {
+    from {
+        transform: translateY();
+    }
+
+    to {
+        transform: translateY(100px);
+    }
+}
+
+.envelope__opener {
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 250px 350px 0 350px;
+    border-color: #315839 transparent transparent transparent;
+    transform: rotate(180deg);
+    position: absolute;
+    top: -250px;
+}
+
+.envelope__inside {
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 250px 350px 0 350px;
+    border-color: #315839 transparent transparent transparent;
+    transform: rotate(0deg);
+    position: absolute;
+    top: 0;
+    z-index: -1;
+}
+
+.envelope__bottom {
+    position: absolute;
+    bottom: 0;
+    width: 0px;
+   height: 0px;
+   border-style: solid;
+   border-width: 0 350px 220px 350px;
+   border-color: transparent transparent var(--hunter-green) transparent;
+   transform: rotate(0deg);
+}
+
+.settings {
+    margin-top: 30px;
+    margin-bottom: 100px;
+    padding: 20px;
+    width: 500px;
+    /* background-color: rgb(128, 134, 138, 0.8); */
+}
+
+@keyframes settings-dissapear {
+    from {
+        opacity: 100%;
+    }
+
+    to {
+        opacity: 0%;
+    }
+}
+
+.settings__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: inherit;
+    color: var(--bone);
+}
+
+#frame-select {
+    min-width: 100px;
+}
+
+.settings__item:nth-child(4),
+.settings__item:nth-child(3) {
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.settings__item:not(:last-child) {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 500;
+}
+
+select {
+    outline: none;
+    border: none;
+    padding: 3px;
+    background-color: var(--terracota);
+    color: var(--white);
+    cursor: pointer;
+}
+
+select:focus {
+    outline: none;
+}
+
+.frame__select-btn {
+    width: 145px;
+    height: 26px;
+    border: none;
+    text-align: right;
+    cursor: pointer;
+}
+
+.frame__select-btn svg,
+.image__select-btn svg {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    padding-top: 3px;
+}
+
+.frame__change {
+    width: 100%;
+    height: 36px;
+    border: none;
+    cursor: pointer;
+}
+
+.image__select-btn {
+    padding: 6px 6px;
+    margin: 0;
+    border: none;
+    width: 200px;
+    white-space: nowrap;    /* Запрещаем тексту переноситься на вторую строку */
+    overflow: hidden;       /* Обрезаем всё, что не влезло в 220px */
+    text-overflow: ellipsis;
+    background-color: var(--terracota);
+    color: var(--white);
+    display: flex;
+    align-items: flex-start;
+    /* gap: 10px; */
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.image__preview {
+    background-color: var(--mulled-wine);
+    color: var(--white);
+    padding: 6px 6px;
+}
+
+.image__list,
+.frame__list {
+    display: none;
+    padding: 0;
+    margin: 0;
+    margin-top: 40px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background-color: var(--mulled-wine);
+    max-width: fit-content;
+    max-height: 305px;
+    overflow-y: scroll;
+    scrollbar-color: var(--frosty-silver) #fff;
+    align-self: flex-end;
+    position: absolute;
+}
+
+.frame__list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 5px;
+    max-height: 326px;
+    /* max-width: 100%; */
+  }
+
+.image__choice,
+.frame__choice {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.image__change {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--white);
+    border: none;
+    cursor: pointer;
+    /* border: var(--mulled-wine) solid 2px; */
+}
+
+.image__choice img {
+    width: 75px;
+    height: 75px;
+    display: block;
+}
+
+.download__btn {
+    width: 100%;
+    background-color: var(--white);
+    border: none;
+    border-radius: 4px;
+    color: var(--terracota);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 0;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.copyright {
+    text-align: center;
+}
+
+.music-wrapper {
+    position: absolute;
+    top: 0;
+    margin-top: 100px;
+}
+
+.music-playlist {
+    width: 250px;
+    padding: 15px;
+    background-color: rgba(119, 18, 30, .7);
+    border-radius: 4px;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    /* position: absolute;
+    top: 0; */
+}
+
+.music-playlist__artist {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    height: 50px;
+    background-color: #222;
+    cursor: pointer;
+}
+
+.music-playlist__thumbnail {
+    max-height: 100%;
+}
+
+.music-playlist__text {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* gap: 5px; */
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10 and IE 11 */
+    user-select: none;
+}
+
+.music-playlist__title {
+    white-space: nowrap;
+    /* max-height: 18px; */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -moz-hyphens: none;
+    -ms-hyphens: none;
+}
+
+.music-playlist__descr {
+    margin: 0;
+    font-size: 13px;
+    color: #e4e4edd5;
+}
+
+.music-playlist__btn {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+    width: 26px;
+    height: 26px;
+}
+
+.music-playlist__btn img {
+    max-width: 100%;
+}
+
+.music-playlist__btns {
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.music-playlist__controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.music-list-btn {
+    margin-right: 30px;
+}
+
+.music__progress {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    background-color: #E4E4ED;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.music__progress::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background-color: var(--mulled-wine);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 4px solid var(--cinnamon-sugar);
+    box-shadow: 0 5px 5px rgba(255, 26, 26, 0.26);
+}
+
+.music__list {
+    visibility: hidden;
+    opacity: 0;
+    /* transform: translateX(-100%); */
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    background-color: rgba(119, 18, 30, .7);
+    max-width: fit-content;
+    height: 300px;
+    overflow-y: scroll;
+    scrollbar-color: var(--bone) var(--berry);
+}
+
+@keyframes music-list-appear {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0%);
+    }
+}
+
+@keyframes music-list-disappear {
+    from {
+        transform: translateX(0%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.music-list-displayed {
+    animation: music-list-appear .2s ease-in forwards;
+}
+
+.music-list-hidden {
+    animation: music-list-disappear .2s ease-in forwards;
+}
+
+.music__item {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    color: var(--strawberry-cream);
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-bottom: rgba(244, 197, 197, 0.5) solid 1px;
+}
+
+.music__item-chosen {
+    color: var(--white);
+}

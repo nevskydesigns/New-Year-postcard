@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодняя открытка конструктор</title>
+    <link rel="icon" type="image/x-icon" href="/img/icon.png">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero__title">Напиши открытку другу!</h1>
+            <div class="postcard">
+                <div class="postcard__body">
+                    <textarea class="postcard__textarea" name="text" id="text" required placeholder="Поздравляю тебя с Новым годом! Желаю..."></textarea>
+                    <div class="postcard__sticker">
+                    </div>
+                </div>
+            </div>
+            <div class="envelope__body">
+                <div class="envelope__opener"></div>
+                <div class="envelope__inside"></div>
+                <div class="envelope__bottom"></div>
+            </div>
+            <div class="settings">
+                <form class="settings__item">
+                    <label for="font-select">Изменить шрифт</label>
+                    <select name="font" id="font-select">
+                        <option class="font-option" value="tenor sans">Tenor Sans</option>
+                        <option class="font-option" value="marmelad">Marmelad</option>
+                        <option class="font-option" value="cormorant garamond">Cormorant Garamond</option>
+                        <option class="font-option" value="open sans">Open Sans</option>
+                        <option class="font-option" value="brusnika">Brusnika</option>
+                        <option class="font-option" value="soroka">Soroka</option>
+                        <option class="font-option" value="intro script r">Intro Script R</option>
+                    </select>
+                    <label for="font-size-select">Размер</label>
+                    <select name="font-size" id="font-size-select">
+                        <option class="font-size-option" value="16">16</option>
+                        <option class="font-size-option" value="18">18</option>
+                        <option class="font-size-option" value="20">20</option>
+                        <option class="font-size-option" value="22">22</option>
+                        <option class="font-size-option" value="24">24</option>
+                    </select>
+                </form>
+                <form class="settings__item">
+                    <label for="bg-select">Изменить фон</label>
+                    <select name="bg" id="bg-select">
+                        <option value="cinnamon sugar" style="background-color: #bb9771; color: #222;">Корица</option>
+                        <!-- <option value="holly leaf" style="background-color: #616852; color: #fff;">Зеленый</option> -->
+                        <option value="frosty silver" style="background-color: #beb3ac; color: #222;">Серебристый</option>
+                        <option value="hunter green" style="background-color: #386641; color: #fff;">Охотничий зеленый</option>
+                        <option value="terracota" style="background-color: #bc4749; color: #fff;">Красновато-коричневый</option>
+                        <option value="cotton field" style="background-color: #f2e8cf; color: #222;">Хлопковое поле</option>
+                        <option value="dusty rose" style="background-color: #ea969a; color: #222;">Пыльная роза</option>
+                        <option value="bone" style="background-color: #e7dfde; color: #222;">Слоновая кость</option>
+                        <option value="berry" style="background-color: #77121e; color: #fff;">Ягода</option>
+                        <option value="blush" style="background-color: #e1827e; color: #222;">Румянец</option>
+                        <option value="strawberry cream" style="background-color: #f4c5c5; color: #222;">Клубничный крем</option>
+                    </select>
+                </form>
+                <div class="settings__item">
+                    <div class="frame__choice">
+                        <span class="frame__select">Изменить рамку</span>
+                        <button class="frame__select-btn" 
+                        style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #78211e 32px, #78211e 64px); background-color: #E4E4ED;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.153 17.6473C11.6217 18.116 12.383 18.116 12.8517 17.6473L20.0517 10.4473C20.5205 9.97854 20.5205 9.21729 20.0517 8.74854C19.583 8.27979 18.8217 8.27979 18.353 8.74854L12.0005 15.101L5.64797 8.75228C5.17922 8.28353 4.41797 8.28353 3.94922 8.75228C3.48047 9.22103 3.48047 9.98229 3.94922 10.451L11.1492 17.651L11.153 17.6473Z" fill="#fff"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <ul class="frame__list">
+                        <!-- <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #78211e 32px, #78211e 64px); background-color: #fff;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #386641 32px, #386641 64px); background-color: #fff;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #e1827e 32px, #e1827e 64px); background-color: #fff;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #beb3ac 32px, #beb3ac 64px); background-color: #fff;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #bb9771 32px, #bb9771 64px); background-color: #fff;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #a4001f 32px, #a4001f 64px); background-color: #d8d9d2;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #386641 32px, #386641 64px); background-color: var(--cotton-field);">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #ab0c27 32px, #ab0c27 64px); background-color: #a5cde3;">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #beb3ac 32px, #beb3ac 64px); background-color: var(--cinnamon-sugar);">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #bb9771 32px, #bb9771 64px); background-color: var(--berry);">
+                            </button>
+                        </li>
+                        <li class="frame__choice">
+                            <button class="frame__change" 
+                            style="background-image: repeating-linear-gradient(45deg, transparent, transparent 32px, #e1827e 32px, #e1827e 64px); background-color: var(--terracota);">
+                            </button>
+                        </li> -->
+                    </ul>
+                </div>
+                <div class="settings__item">
+                    <div class="image__choice">
+                        <span class="image__select">Изменить изображение</span>
+                        <button class="image__select-btn">
+                            <span class="image__select-text">Сахарная трость</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.153 17.6473C11.6217 18.116 12.383 18.116 12.8517 17.6473L20.0517 10.4473C20.5205 9.97854 20.5205 9.21729 20.0517 8.74854C19.583 8.27979 18.8217 8.27979 18.353 8.74854L12.0005 15.101L5.64797 8.75228C5.17922 8.28353 4.41797 8.28353 3.94922 8.75228C3.48047 9.22103 3.48047 9.98229 3.94922 10.451L11.1492 17.651L11.153 17.6473Z" fill="#fff"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <ul class="image__list">
+                        <!-- <li class="image__choice">
+                            <button class="image__change">
+                                <img class="image__item" src="img/candy_cane.png" alt="Сахарная трость">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img class="image__item" src="img/cinnamon_bun.png" alt="Булочка с корицей">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img class="image__item" src="img/cone.png" alt="Шишка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img class="image__item" src="img/ginger_cookie.png" alt="Имбирный пряник">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/pretzel.png" alt="Бретцель">
+                            </button>  
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/sandwich.png" alt="Бутер с икрой">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/snowflakes.png" alt="Снежинка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/tree_cookie.png" alt="Елочная игрушка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/wreath.png" alt="Новогодний венок">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/hot_chocolate.png" alt="Горячий шоколад">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/mug.png" alt="Кружка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/mug_2.png" alt="Кружка 2">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/merry_go-round.png" alt="Карусель">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/snowball.png" alt="Снежный шар">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/composition.png" alt="Чашка с блюдцем">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/candles.png" alt="Свечки">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/gingerbread.png" alt="Пряник">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/snowflake_cookie.png" alt="Печенье снежинка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/teddy_bear.png" alt="Плюшевый мишка">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/snowman.png" alt="Снеговик">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/snowman_in-hat.png" alt="Снеговик в шапочке">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/gingerbread_in-mug.png" alt="Пряничный человечек в кружке">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/present.png" alt="Подарок">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/nutcracker.png" alt="Щелкунчик">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/candy_canes.png" alt="Сахарные трости">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/merry_xmas.png" alt="Merry christmas">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/season_of-joy.png" alt="Season of joy">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/christmas_wishes.png" alt="Christmas wishes">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/cat.png" alt="Кот с гирляндой">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/sloth.png" alt="Ленивец">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/dog.png" alt="Такса в свитере">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/fox.png" alt="Лисичка с какао">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/bear.png" alt="Мишка на шаре">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/cookies.png" alt="Печенья">
+                            </button>
+                        </li>
+                        <li class="image__choice">
+                            <button class="image__change">
+                                <img src="img/panda.png" alt="Панда">
+                            </button>
+                        </li> -->
+                    </ul>
+                </div>
+                <button class="download__btn" type="submit">Отправить открытку</button>
+            </div>
+            <span class="copyright">Developer: juyeon the cat <br>@2025-2026</span>
+        </div>
+        <div class="music-wrapper">
+            <div class="music-playlist">
+                <div class="music-playlist__artist no--active">
+                    <img src="img/album-thumbnail.jpg" class="music-playlist__thumbnail" alt="">
+                    <div class="music-playlist__text">
+                        <p class="music-playlist__title">Winter Wonderland</p>
+                        <p class="music-playlist__descr">Michael Buble</p>
+                    </div>
+                </div>
+                <div class="music-playlist__btns">
+                    <!-- <button class="music-playlist__btn music-list-btn">
+                        <img src="img/music-list.svg">
+                    </button> -->
+                    <div class="music-playlist__controls">
+                        <button class="music-playlist__btn back-btn">
+                            <img src="img/backwards.svg">
+                        </button>
+                        <audio class="music__player" src="music/Michael_Buble-Winter_Wonderland.wav" type="audio/wav">
+                        </audio>
+                        <button onclick="playPause()" class="music-playlist__btn play-btn">
+                            <img src="img/play.svg">
+                        </button>
+                        <button class="music-playlist__btn next-btn">
+                            <img src="img/forwards.svg">
+                        </button>
+                    </div>
+                </div>
+                <input class="music__progress" type="range" value="0">
+            </div>
+            <ul class="music__list music__list-hidden">
+                <!-- <li class="music__item">Michael Buble - Winter Wonderland</li>
+                <li class="music__item">Kelly Clarkson - Underneath the Tree</li>
+                <li class="music__item">Mariah Carey - All I Want for Christmas</li>
+                <li class="music__item">Sia - Candy Cane Lane</li>
+                <li class="music__item">Brenda Lee - Rockin Around The Christmas Tree</li>
+                <li class="music__item">Nat Ling Cole - The Christmas Song</li>
+                <li class="music__item">Dean Martin - A Marshmallow World</li>
+                <li class="music__item">Lyn Lapid - Messed Up On Christmas</li>
+                <li class="music__item">Justin Bieber - Mistletoe</li>
+                <li class="music__item">Ariana Grande - Santa Tell Me</li>
+                <li class="music__item">Sabrina Carprenter - A Nonsense Christmas</li>
+                <li class="music__item">Sabrina Carprenter - buy me presents</li>
+                <li class="music__item">Billie Eilish - Have yourself a merry little christmas</li>
+                <li class="music__item">The Boyz - Candle Light</li>
+                <li class="music__item">V - Winter Ahead (feat. Park Hyo Shin)</li>
+                <li class="music__item">Jonas Brothers - I Need You Christmas</li>
+                <li class="music__item">Моя Мишель - Зима в сердце</li>
+                <li class="music__item">Моя Мишель - Ветер меняет напраление</li> -->
+            </ul>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/dom-to-image@2.6.0/src/dom-to-image.min.js"></script>
+    <script src="dicts.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+@media(max-width: 380px) {
+    .hero {
+        padding-top: 50px;
+    }
+    
+    .hero__title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .postcard {
+        /* display: none; */
+        width: calc(100% - 50px);
+        height: 200px;
+        padding: 13px;
+    }
+
+    .postcard__body {
+        padding: 10px;
+    }
+
+    .postcard__textarea {
+        font-size: 12px;
+    }
+
+    .postcard__sticker {
+        width: 60px;
+        height: 60px;
+    }
+
+    .envelope__body {
+        width: auto;
+        top: 250px;
+        height: 330px;
+    }
+
+    .envelope__body::before{
+        border-width: 190px 0 190px 350px;
+    }
+    
+    .envelope__body::after{
+        border-width: 190px 350px 190px 0;
+    }
+
+    .envelope__opener,
+    .envelope__inside {
+        border-width: 200px 160px 0 190px;
+    }
+
+    .envelope__opener{
+        top: -200px;
+    }
+
+    .envelope__bottom {
+        border-width: 0 160px 210px 190px;
+    }
+
+    .settings {
+        width: 100%;
+        padding: 15px;
+        padding-top: 0;
+        padding-bottom: 0;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .settings__item {
+        font-size: 12px;
+    }
+
+    .settings__item:first-child select{
+        width: 120px;
+    }
+
+    .image__list{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .download__btn {
+        font-size: 16px;
+        padding: 7px 0;
+        margin-top: 10px;
+    }
+
+    .music-wrapper {
+        /* display: none; */
+        bottom: 0;
+        top: unset;
+        position: fixed;
+        width: 100%;
+        margin-top: unset;
+    }
+
+    .music-playlist {
+        width: 100%;
+        /* flex-direction: row; */
+        gap: 8px;
+    }
+
+    .music-playlist__title {
+        font-size: 8px;
+    }
+
+    .music-playlist__btn {
+        width: 20px;
+        height: 20px;
+    }
+
+    .music-playlist__btns {
+        gap: 8px;
+    }
+
+    .music-list-btn {
+        margin-right: unset;
+    }
+
+    .music__progress {
+        height: 2px;
+        width: auto;
+    }
+
+    .music__progress::-webkit-slider-thumb {
+        width: 12px;
+        height: 12px;
+        border: 2px solid var(--cinnamon-sugar);
+    }
+}
