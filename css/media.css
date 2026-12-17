@@ -85,10 +85,10 @@
     .music-wrapper {
         /* display: none; */
         bottom: 0;
-        top: unset;
+        top: auto;
         position: fixed;
         width: 100%;
-        margin-top: unset;
+        margin-top: 0;
     }
 
     .music-playlist {
