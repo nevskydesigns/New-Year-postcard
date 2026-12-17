@@ -101,7 +101,7 @@ body {
     color: var(--strawberry-cream);
     font-family: 'Tenor Sans', sans-serif;
     font-weight: 400;
-    background-image: url(../img/bg.jpg);
+    background-image: url(/img/bg.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position-y: -200px;
@@ -172,7 +172,7 @@ body {
     bottom: 0;
     width: 120px;
     height: 120px;
-    background-image: url(../img/candy_cane.png);
+    background-image: url(/img/candy_cane.png);
     background-repeat: no-repeat;
     background-size: contain;
 }
@@ -569,7 +569,7 @@ select:focus {
 }
 
 .music__list {
-    visibility: hidden;
+    display: none;
     opacity: 0;
     /* transform: translateX(-100%); */
     margin: 0;
