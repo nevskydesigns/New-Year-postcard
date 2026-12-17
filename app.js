@@ -68,7 +68,7 @@ function changeFont() {
     }
 }
 
-fontSelectForm.addEventListener('click', (changeFont))
+fontSelectForm.addEventListener('change', (changeFont))
 
 
 // Change font size
@@ -77,7 +77,7 @@ function changeFontSize() {
     textArea.style.fontSize = `${fontSizeForm.value}px`
 } 
 
-fontSizeForm.addEventListener('click', (changeFontSize))
+fontSizeForm.addEventListener('change', (changeFontSize))
 
 // Change Bg
 const bgSelectForm = document.getElementById('bg-select')
@@ -102,7 +102,7 @@ function changeBg() {
     }
 }
 
-bgSelectForm.addEventListener('click', (changeBg))
+bgSelectForm.addEventListener('change', (changeBg))
 
 // Show frame choice list
 const frameChangeBtn = document.querySelector('.frame__select-btn')
