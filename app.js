@@ -345,7 +345,7 @@ let musicProgress = document.querySelector('.music__progress')
 
 
 function playPause() {
-    if(musicBtnImg.src === 'http://127.0.0.1:5500/img/pause.svg') {
+    if(musicBtnImg.src === 'img/pause.svg') {
         musicPlayer.pause()
         musicBtnImg.src = 'img/play.svg'
     }
