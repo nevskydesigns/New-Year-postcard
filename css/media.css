@@ -74,6 +74,7 @@
 
     .image__list{
         grid-template-columns: repeat(3, 1fr);
+        max-height: 228px;
     }
 
     .download__btn {
