@@ -239,25 +239,25 @@ let songsList = [
     },
 
     {
-        src: 'music/Underneath_the_Tree-Kelly_Clarkson.mp3',
+        src: 'music/Kelly_Clarkson-Underneath_the_Tree.mp3',
         title: 'Underneath the Tree - Kelly Clarkson',
         thumbnail: 'img/kelly_clarkson.jpg'
     },
 
     {
-        src: 'music/All_I_Want_for_Christmas_Is_You-Mariah_Carey.mp3',
+        src: 'music/Mariah_Carey-All_I_Want_for_Christmas_Is_You.mp3',
         title: 'All I Want for Christmas - Mariah Carey',
         thumbnail: 'img/mariah_carey.jpg'
     },
 
     {
-        src: 'music/Candy_Cane_Lane-Sia.mp3',
+        src: 'music/Sia-Candy_Cane_Lane.mp3',
         title: 'Candy Cane Lane - Sia',
         thumbnail: 'img/sia.jpg'
     },
 
     {
-        src: 'music/Rockin_Around_The_Christmas_Tree-Brenda_Lee.mp3',
+        src: 'music/Brenda_Lee-Rockin_Around_The_Christmas_Tree.mp3',
         title: 'Rockin Around The Christmas Tree - Brenda Lee',
         thumbnail: 'img/brenda_lee.jpg'
     },
@@ -281,13 +281,13 @@ let songsList = [
     },
 
     {
-        src: 'music/Mistletoe-Justin_Bieber.mp3',
+        src: 'music/Justin_Bieber-Mistletoe.mp3',
         title: 'Mistletoe - Justin Bieber',
         thumbnail: 'img/justin_bieber.jpg'
     },
 
     {
-        src: 'music/Santa_Tell_Me-Ariana_Grande.mp3',
+        src: 'music/Ariana_Grande-Santa_Tell_Me.mp3',
         title: 'Santa Tell Me - Ariana Grande',
         thumbnail: 'img/ariana_grande.jpg'
     },
@@ -299,7 +299,7 @@ let songsList = [
     },
 
     {
-        src: 'music/Sabrina_Carpenter-buy _me_presents.mp3',
+        src: 'music/Sabrina_Carpenter-buy_me_presents.mp3',
         title: 'buy me presents - Sabrina Carprenter',
         thumbnail: 'img/album-thumbnail.jpg'
     },
@@ -323,7 +323,7 @@ let songsList = [
     },
 
     {
-        src: 'music/I_Need_You_Christmas-Jonas_Brothers.mp3',
+        src: 'music/Jonas_Brothers-I_Need_You_Christmas.mp3',
         title: 'I Need You Christmas - Jonas Brothers',
         thumbnail: 'img/jonas_brothers.jpg'
     },
