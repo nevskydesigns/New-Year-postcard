@@ -72,6 +72,10 @@
         width: 120px;
     }
 
+    .frame__list {
+        max-height: 220px;
+    }
+
     .image__list{
         grid-template-columns: repeat(3, 1fr);
         max-height: 228px;
