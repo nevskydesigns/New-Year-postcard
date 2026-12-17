@@ -44,6 +44,8 @@ const frameDict = {
 }
 
 const musicDict = {
+    '1 Wish' : 'Ava Max',
+    'Christmas night with you' : 'Kadiatou',
     'Winter Wonderland' : 'Michael Buble',
     'Underneath the Tree' : 'Kelly Clarkson',
     'All I Want for Christmas' : 'Mariah Carey',
