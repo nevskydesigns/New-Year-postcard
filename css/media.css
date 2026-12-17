@@ -35,11 +35,11 @@
     }
 
     .envelope__body::before{
-        border-width: 190px 0 190px 350px;
+        border-width: 170px 0 160px 350px;
     }
     
     .envelope__body::after{
-        border-width: 190px 350px 190px 0;
+        border-width: 160px 350px 170px 0;
     }
 
     .envelope__opener,
