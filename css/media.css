@@ -65,7 +65,7 @@
     }
 
     .settings__item {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .settings__item:first-child select{
@@ -112,7 +112,7 @@
     }
 
     .music-playlist__descr {
-        font-size: 10px;
+        font-size: 11px;
     }
 
     .music-playlist__controls{
