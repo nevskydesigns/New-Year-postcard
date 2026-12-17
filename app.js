@@ -354,14 +354,14 @@ let musicProgress = document.querySelector('.music__progress')
 
 
 function playPause() {
-    if(musicBtnImg.src === 'img/pause.svg') {
+    if(musicBtnImg.src === '../img/pause.svg') {
         musicPlayer.pause()
-        musicBtnImg.src = 'img/play.svg'
+        musicBtnImg.src = '../img/play.svg'
     }
 
     else {
         musicPlayer.play()
-        musicBtnImg.src = 'img/pause.svg'
+        musicBtnImg.src = '../img/pause.svg'
         setInterval(() => {
             musicProgress.value = musicPlayer.currentTime
         }, 500)
