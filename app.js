@@ -178,6 +178,8 @@ const settings = document.querySelector('.settings')
 const envelopeBody = document.querySelector('.envelope__body')
 const envelopeOpener = document.querySelector('.envelope__opener')
 
+const scale = 3
+const rect = postcard.getBoundingClientRect();
 downloadBtn.addEventListener('click', () => {
     if(textArea.value.length != 0) {
         settings.style.animation = 'settings-dissapear .5s ease-in forwards'
@@ -193,6 +195,13 @@ downloadBtn.addEventListener('click', () => {
         domtoimage.toPng(postcard, {
             // width: 1920,
             // height: 1080,
+            width: rect.width * scale,
+            height: rect.height * scale,
+            style: {
+                transform: `scale(${scale})`,
+                transformOrigin: 'top left',
+                width: `${rect.width}px`,
+                height: `${rect.height}px`}
         }) 
         .then(function (dataUrl) {
             const downloadLink = document.createElement('a')
