@@ -74,10 +74,11 @@
 
     .frame__list {
         max-height: 200px;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     }
 
     .frame__change {
-        height: 32px;
+        height: 30px;
     }
 
     .image__list{
