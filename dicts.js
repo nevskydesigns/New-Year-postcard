@@ -61,5 +61,5 @@ const musicDict = {
     'Winter Ahead (feat. Park Hyo Shin)' : 'V',
     'I Need You Christmas' : 'Jonas Brothers',
     'Зима в сердце' : 'Моя Мишель',
-    'Ветер меняет напраление' : 'Моя Мишель'
+    'Ветер меняет направление' : 'Моя Мишель'
 }
