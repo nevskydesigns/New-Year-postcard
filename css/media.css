@@ -113,7 +113,6 @@
         width: calc(100vw - 30px);
         /* flex-direction: row; */
         gap: 8px;
-        border-radius: 11px;
     }
 
     .music-playlist__title {
