@@ -462,7 +462,7 @@ select:focus {
     width: 250px;
     padding: 15px;
     background-color: rgba(119, 18, 30, .7);
-    border-radius: 4px;
+    border-radius: 8px;
     color: var(--white);
     display: flex;
     flex-direction: column;
