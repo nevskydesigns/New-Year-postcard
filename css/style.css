@@ -494,6 +494,7 @@ select:focus {
     -webkit-user-select: none; /* Safari */
     -ms-user-select: none; /* IE 10 and IE 11 */
     user-select: none;
+	overflow: hidden;
 }
 
 .music-playlist__title {
