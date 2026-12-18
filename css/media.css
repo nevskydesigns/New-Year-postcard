@@ -1,4 +1,8 @@
 @media(max-width: 390px) {
+    body {
+        background-position-y: auto;
+    }
+    
     .hero {
         padding-top: 50px;
     }
