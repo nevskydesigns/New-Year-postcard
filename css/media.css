@@ -81,6 +81,10 @@
         width: 120px;
     }
 
+    #font-size-select {
+        width: auto;
+    }
+
     .frame__list {
         max-height: 200px;
         grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
