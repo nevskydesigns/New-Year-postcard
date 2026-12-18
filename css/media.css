@@ -69,6 +69,10 @@
         font-size: 14px;
     }
 
+    .settings__item:first-child {
+        gap: 8px;
+    }
+
     .settings__item:first-child select{
         width: 120px;
     }
