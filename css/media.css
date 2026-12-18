@@ -1,6 +1,6 @@
 @media(max-width: 390px) {
     body {
-        background-position-y: auto;
+        background-position-y: 0;
     }
     
     .hero {
