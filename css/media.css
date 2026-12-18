@@ -10,7 +10,7 @@
 
     .postcard {
         /* display: none; */
-        width: calc(100% - 61px);
+        width: calc(100% - 55px);
         height: 200px;
         padding: 13px;
     }
@@ -113,6 +113,7 @@
         width: calc(100vw - 30px);
         /* flex-direction: row; */
         gap: 8px;
+        border-radius: 11px;
     }
 
     .music-playlist__title {
