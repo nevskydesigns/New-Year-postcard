@@ -259,13 +259,13 @@ let songsList = [
     },
 
     {
-        src: 'music/Kelly_Clarkson-Underneath_the_Tree.mp3',
+        src: 'music/Kelly_Clarkson-Underneath_The_Tree.mp3',
         title: 'Underneath the Tree - Kelly Clarkson',
         thumbnail: 'img/kelly_clarkson.jpg'
     },
 
     {
-        src: 'music/Mariah_Carey-All_I_Want_for_Christmas_Is_You.mp3',
+        src: 'music/Mariah_Carey-All_I_Want_For_Christmas_Is_You.mp3',
         title: 'All I Want for Christmas - Mariah Carey',
         thumbnail: 'img/mariah_carey.jpg'
     },
