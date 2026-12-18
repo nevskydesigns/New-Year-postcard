@@ -110,7 +110,7 @@
     }
 
     .music-playlist {
-        width: 100%;
+        width: calc(100vw - 30px);
         /* flex-direction: row; */
         gap: 8px;
     }
