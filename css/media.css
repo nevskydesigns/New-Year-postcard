@@ -124,7 +124,7 @@
     .music-playlist {
         width: calc(100vw - 30px);
         /* flex-direction: row; */
-        gap: 8px;
+        gap: 5px;
     }
 
     .music-playlist__title {
