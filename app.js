@@ -373,19 +373,32 @@ function playPause() {
     else {
         musicPlayer.play()
         musicBtnImg.src = 'img/pause.svg'
-        setInterval(() => {
-            musicProgress.value = musicPlayer.currentTime
-        }, 500)
+        // setInterval(() => {
+        //     musicProgress.value = musicPlayer.currentTime
+        // }, 500)
     }
 }
 
-musicPlayer.onloadedmetadata = () => {
-    setTimeout(() => {
-      console.log('Duration after delay:', musicPlayer.duration);
-      musicProgress.max = musicPlayer.duration || 0;
-      musicProgress.value = musicPlayer.currentTime
-    }, 200);
-  }
+musicPlayer.addEventListener('loadedmetadata', () => {
+    musicProgress.max = musicPlayer.duration;
+    musicProgress.value = 0;
+});
+
+// 2. Во время игры плавно двигаем ползунок
+musicPlayer.addEventListener('timeupdate', () => {
+    if (musicPlayer.duration) {
+        musicProgress.max = musicPlayer.duration;
+        musicProgress.value = musicPlayer.currentTime;
+    }
+});
+
+// musicPlayer.onloadedmetadata = () => {
+//     setTimeout(() => {
+//       console.log('Duration after delay:', musicPlayer.duration);
+//       musicProgress.max = musicPlayer.duration || 0;
+//       musicProgress.value = musicPlayer.currentTime
+//     }, 200);
+//   }
 
 musicProgress.onchange = function() {
     musicPlayer.play()
@@ -397,13 +410,13 @@ let number = 0
 musicNext.addEventListener('click', () => {
     number++
 
-    musicPlayer.onloadedmetadata = () => {
-        setTimeout(() => {
-          console.log('Duration after delay:', musicPlayer.duration);
-          musicProgress.max = musicPlayer.duration || 0;
-          musicProgress.value = musicPlayer.currentTime
-        }, 200);
-      }
+    // musicPlayer.onloadedmetadata = () => {
+    //     setTimeout(() => {
+    //       console.log('Duration after delay:', musicPlayer.duration);
+    //       musicProgress.max = musicPlayer.duration || 0;
+    //       musicProgress.value = musicPlayer.currentTime
+    //     }, 200);
+    //   }
 
     musicPlayer.src = songsList[number].src
     const currentSong = Object.keys(musicDict)[number]
@@ -419,13 +432,13 @@ musicNext.addEventListener('click', () => {
 musicBack.addEventListener('click', () => {
     number --
 
-    musicPlayer.onloadedmetadata = () => {
-        setTimeout(() => {
-          console.log('Duration after delay:', musicPlayer.duration);
-          musicProgress.max = musicPlayer.duration || 0;
-          musicProgress.value = musicPlayer.currentTime
-        }, 200);
-      }
+    // musicPlayer.onloadedmetadata = () => {
+    //     setTimeout(() => {
+    //       console.log('Duration after delay:', musicPlayer.duration);
+    //       musicProgress.max = musicPlayer.duration || 0;
+    //       musicProgress.value = musicPlayer.currentTime
+    //     }, 200);
+    //   }
 
     musicPlayer.src = songsList[number].src
     const currentSong = Object.keys(musicDict)[number]
@@ -440,13 +453,13 @@ musicBack.addEventListener('click', () => {
 musicPlayer.addEventListener('ended', () => {
     number++
 
-    musicPlayer.onloadedmetadata = () => {
-        setTimeout(() => {
-          console.log('Duration after delay:', musicPlayer.duration);
-          musicProgress.max = musicPlayer.duration || 0;
-          musicProgress.value = musicPlayer.currentTime
-        }, 200);
-      }
+    // musicPlayer.onloadedmetadata = () => {
+    //     setTimeout(() => {
+    //       console.log('Duration after delay:', musicPlayer.duration);
+    //       musicProgress.max = musicPlayer.duration || 0;
+    //       musicProgress.value = musicPlayer.currentTime
+    //     }, 200);
+    //   }
 
     musicPlayer.src = songsList[number].src
     const currentSong = Object.keys(musicDict)[number]
@@ -488,13 +501,13 @@ musicItem.forEach((change) => {
         const song = songsList.find(s => s.title === change.textContent)
         if(song) {
 
-            musicPlayer.onloadedmetadata = () => {
-                setTimeout(() => {
-                  console.log('Duration after delay:', musicPlayer.duration);
-                  musicProgress.max = musicPlayer.duration || 0;
-                  musicProgress.value = musicPlayer.currentTime
-                }, 200);
-              }
+            // musicPlayer.onloadedmetadata = () => {
+            //     setTimeout(() => {
+            //       console.log('Duration after delay:', musicPlayer.duration);
+            //       musicProgress.max = musicPlayer.duration || 0;
+            //       musicProgress.value = musicPlayer.currentTime
+            //     }, 200);
+            //   }
             
             musicItem.forEach((change) => {
                 change.classList.remove('music__item-chosen')
