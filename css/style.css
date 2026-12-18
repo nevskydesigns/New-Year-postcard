@@ -461,7 +461,7 @@ select:focus {
 .music-playlist {
     width: 250px;
     padding: 15px;
-    background-color: rgba(119, 18, 30, .7);
+    background-color: rgba(119, 18, 30, .75);
     border-radius: 8px;
     color: var(--white);
     display: flex;
